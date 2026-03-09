@@ -1,0 +1,161 @@
+Topic:
+
+The Reason of an Increasing Period of a Pendulum with Large Angles.
+
+Small-Angle Approximation Limitations.
+
+Author: Granth Mohta  
+Topics: Classical mechanics, Simple harmonic Motion.
+High school level.
+
+
+Abstract
+
+One of the best known systems in introductory physics is the simple pendulum. The formula T = 2pi sqrt (L/g) is normally used to provide its time period. Nevertheless, this statement can be made only regarding small-angle oscillation. As the amplitude increases the period is longer than it would be based on the small-angle formula. The paper examines the cause of this difference and obtains the precise expression of the period of the pendulum by energy calculations. It is analyzed in terms of the breakdown of approximations in elementary physics at larger amplitudes.
+
+1) Introduction
+
+One of the first examples of oscillatory systems studied in physics is the simple pendulum. It is made up of a mass connected to a string which swings because of the effect of gravity.
+
+In the majority of textbooks, a pendulum time period is indicated as follows:
+
+T = 2π√(L/g)
+
+where
+
+L = length of the pendulum  
+g = acceleration due to gravity.
+
+According to this formula, the period is not dependent on the amplitude of oscillation. As experiments however demonstrate the period increases slightly as the pendulum swings over more angles.
+
+This brings up an interesting question:
+
+What is the problem with the large-amplitude standard formula?
+
+2)Equation of Motion
+
+Take the pendulum out of position by an angle 0.
+
+The torque is restoring to the pendulum.
+
+τ = –mgL sinθ
+
+The rotational form of Newton second law was used.
+
+τ = Iα
+
+with the moment of inertia.
+
+I = mL²
+
+we obtain
+
+mL² (d²θ/dt²) = –mgL sinθ
+
+Dividing by mL² gives
+
+d²θ/dt² + (g/L) sinθ = 0
+
+This is the same equation of motion of a pendulum.
+
+3)Small-Angle Approximation
+
+In the case of a small angle (less than approximately 10⁻ degrees),
+
+sinθ ≈ θ
+
+Replacing this approximation in the equation yields
+
+d²θ/dt² + (g/L) θ = 0
+
+This is a formula that defines simple harmonic motion.
+
+Out of which we get the well-known conclusion.
+
+T = 2π√(L/g)
+
+This is the reason as to why the pendulum is commonly considered to be an SHM system.
+
+5)Why the Approximation Fails
+
+At higher angles, it can be approximated by
+
+sinθ ≈ θ
+
+is no longer accurate.
+
+For example
+
+θ = 30°  
+sinθ ≈ 0.5  
+θ in radians ≈ 0.52
+
+The distinction becomes evident.
+
+Since the restoring force is less than estimated by the linear approximation, the pendulum will move at a slower rate hence prolonging the time period.
+
+6)Energy Approach
+
+The conservation of energy can be used to give a more accurate analysis.
+
+The pendulum is at rest at the highest point 0.
+
+Total energy is thus purely potential.
+
+Painful energy relative to the bottom is
+
+U = mgL(1 – cosθ)
+
+As the pendulum moves downwards, this potential energy transforms to kinetic energy.
+
+Conservation of energy is used,
+
+½ m(L dθ/dt)² + mgL(1 – cosθ) = constant
+
+This relationship enables us to know the velocity of the pendulum at any angle.
+
+Precise Expression of the Period.
+
+The energy equation can be used to obtain the exact value of the period by integrating a single oscillation.
+
+The result shows that
+
+T = 2π√(L/g) × correction factor
+
+The correction factor is dependent on the amplitude.
+
+The higher the amplitude the larger the period than the prediction in the small angle.
+
+For example:
+
+At 10° amplitude – error ≈ 0.1 %  
+At 45° amplitude – error ≈ 5 %  
+At 90° amplitude – error ≈ 18 %
+
+7)Physical Interpretation
+
+Periodic increase is due to the fact the restoring force does not directly proportional to displacement.
+
+The restoring force in simple harmonic motion is linear,i.e.
+
+F ∝ displacement
+
+But in a pendulum the restoring force is dependent on.
+
+sinθ
+
+that increases slowly than 0 at large angles.
+
+This slows down the acceleration and elevates the oscillation time.
+
+8)Conclusion
+
+The well-known formula of pendulum period is only an approximation that is valid at small angles. The nonlinear term sin 0 in the equation of motion causes deviations of simple harmonic motion at larger amplitudes. With the increase in amplitude of oscillation, the restoring force decreases in strength than expected by the linear approximation thus the period of oscillation increases.
+
+This case illustrates the ability of approximations used in introductory physics to collapse as well as emphasizing the importance of looking at the underlying mechanics of physical systems.
+
+References
+
+Halliday, Resnick, Walker -Principles of Physics.  
+Morin -Introduction to Classical Mechanics.  
+Feynman lectures on physics.
